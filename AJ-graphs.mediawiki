@@ -1,1 +1,1 @@
-AJ graphs represent the structure of the cell medioapical surface in an off-lattice mesh. We employ a graph (V,E) to represent the neighborhood relationships among the vertices in the mesh. The mesh is initialized based on the measurements given by [Hessian detectors]
+AJ graphs represent the structure of the cell medioapical surface in an off-lattice mesh. We employ a graph (V,E) to represent the neighborhood relationships among the vertices in the mesh. The mesh is initialized based on the measurements given by [[Hessian filters]]
