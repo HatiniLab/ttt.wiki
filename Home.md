@@ -6,5 +6,3 @@ We will start releasing different algorithms we have developed in our lab as a c
 
 Clone our git repository to get the code
 git clone https://github.com/HatiniLab/ttt.git
-
-Your probably want to take a look at the [[User Guide]]
