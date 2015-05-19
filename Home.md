@@ -7,6 +7,6 @@ We will start releasing different algorithms we have developed in our lab as a c
 Cilla R, Mechery V, Hernandez de Madrid B, Del Signore S, Dotu I, Hatini V (2015) Segmentation and Tracking of Adherens Junctions in 3D for the Analysis of Epithelial Tissue Morphogenesis. PLoS Comput Biol 11(4): e1004124. doi:10.1371/journal.pcbi.1004124
 
 
-Currently, TTT provides algorithms for [Tissue Deconvolution][Deconvolution]. We are working hard to release altorithms for Hessian object detection, Anisotropic Diffusion, AJ Graphs, Cell Graphs and Cell correspondences. In the future a Qt GUI will be provided.
+Currently, TTT provides algorithms for [Deconvolution](./Deconvolution). We are working hard to release algorithms for [Hessian object detection](./Hessian-filters), [Anisotropic Diffusion](./Anisotropic-diffusion), [AJ Graphs](./AJ-Graphs), [Cell Graphs](./Cell-Graphs) and [Cell Lineage Extraction](./Cell-Lineage-extraction). In the future a Qt GUI will be provided.
 
-Probably you want to take a look into the [installation instructions][Install].
+Probably you want to take a look into the [Install].

@@ -1,17 +1,29 @@
-In order to use ttt you first have to clone the sources from our repository:
 
--
+ttt is mostly written in C++ employing [Insight Toolkit](http://www.itk.org/) to perform image processing, [VTK](http://www.vtk.org/) for visualization, Qt at the graphical interface, [boost|http://www.boost.org/] to model [graphs](http://www.boost.org/libs/graph/doc/) and [COIN-OR](http://www.coin-or.org/) to solve [integer programming](http://www.coin-or.org/projects/Clp.xml) optimization problems. You need to have this software properly configured in your system to use the complete functionality of our system.
+#Install Prerequisites
+- ##  Linux/Ubuntu
+  First, install boost and qt and COIN-OR CLP from the software repository
 
-ttt is mostly written in C++ employing Insight Toolkit to perform image processing, VTK for visualization, Qt at the graphical interface, boost to model graphs and COIN-OR to solve integer programming optimization problems. You need to have this software in your computer properly setup to use ttt. 
+  `apt-get install  libboost-graph-dev qtbase5-dev coinor-libclp-dev`
 
-ttt employs the CMake build system to generate the different software products of the framework. To configure the sources, do
+  Then you need to [build VTK](http://www.vtk.org/Wiki/VTK/Configure_and_Build) with Qt5 support.
 
-cmake <path-to ttt source directory>
+  Now you need to build ITK. You can follow the [instructions](/http://itk.org/ITKSoftwareGuide/html/Book1/ITKSoftwareGuide-Book1ch2.html#x27-170002) provided at the [ITK software guide](http://itk.org/ITKSoftwareGuide/html/Book1/ITKSoftwareGuide-Book1.html). Do not forget to enable ItkVtkGlue module. You will have to provide the path to the VTK installation directory in your system.
 
-to configure the sources.
+#Compile ttt
 
-Then run make to compile the sources.
+Clone out github repository
 
-Use make test to run the different samples
+`git clone http://www.github.com/hatinilab/ttt`
 
+ttt employs CMake build system to generate the different software products of the framework. To configure the sources, create a build directory and execute
 
+` cmake <path-to-ttt-directory`
+
+Once you have configured the system, you can build invoking
+
+`make`
+
+You can execute the different tests described on this guide employing
+
+`make test <TestName>`
