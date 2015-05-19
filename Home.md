@@ -4,6 +4,6 @@ We release TTT in an effort to provide methods to obtain accurate descriptions o
 
 We will start releasing different algorithms we have developed in our lab as a companion to the paper recently published. 
 
-Clone this repository
+Check out our GIT repository
  
-Your probably want to check out our User Guide
+Your probably want to take a look at the [User Guide]
