@@ -2,7 +2,11 @@ We release TTT in an effort to provide methods to obtain accurate descriptions o
 
 ![TTT processes confocal image time lapses to measure and track epithelial cells from Drosophila Melanogaster](http://journals.plos.org/ploscompbiol/article/figure/image?size=large&id=info:doi/10.1371/journal.pcbi.1004124.g001)
 
-We will start releasing different algorithms we have developed in our lab as a companion to the paper recently published. 
+We will start releasing different algorithms we have developed in our lab as a companion to our recent [PLoS Computational Biology ](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004124) paper
 
-Clone our git repository to get the code
-git clone https://github.com/HatiniLab/ttt.git
+Cilla R, Mechery V, Hernandez de Madrid B, Del Signore S, Dotu I, Hatini V (2015) Segmentation and Tracking of Adherens Junctions in 3D for the Analysis of Epithelial Tissue Morphogenesis. PLoS Comput Biol 11(4): e1004124. doi:10.1371/journal.pcbi.1004124
+
+
+Currently, TTT provides algorithms for [Tissue Deconvolution][Deconvolution]. We are working hard to release altorithms for Hessian object detection, Anisotropic Diffusion, AJ Graphs, Cell Graphs and Cell correspondences. In the future a Qt GUI will be provided.
+
+Probably you want to take a look into the [installation instructions][Install].
