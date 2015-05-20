@@ -4,11 +4,11 @@ ttt is mostly written in C++ employing [Insight Toolkit](http://www.itk.org/) to
 - ##  Linux/Ubuntu
 *  First, install boost and qt and COIN-OR CLP from the software repository
 
- * `apt-get install  libboost-graph-dev qtbase5-dev coinor-libclp-dev`
+ - `apt-get install  libboost-graph-dev qtbase5-dev coinor-libclp-dev`
 
- * Then you need to [build VTK](http://www.vtk.org/Wiki/VTK/Configure_and_Build) with Qt5 support.
+ - Build [VTK](http://www.vtk.org/Wiki/VTK/Configure_and_Build) with Qt5 support.
 
-  Now you need to build ITK. You can follow the [instructions](/http://itk.org/ITKSoftwareGuide/html/Book1/ITKSoftwareGuide-Book1ch2.html#x27-170002) provided at the [ITK software guide](http://itk.org/ITKSoftwareGuide/html/Book1/ITKSoftwareGuide-Book1.html). Do not forget to enable ItkVtkGlue module. You will have to provide the path to the VTK installation directory in your system.
+- Build ITK. You can follow the [instructions](/http://itk.org/ITKSoftwareGuide/html/Book1/ITKSoftwareGuide-Book1ch2.html#x27-170002) provided at the [ITK software guide](http://itk.org/ITKSoftwareGuide/html/Book1/ITKSoftwareGuide-Book1.html). Do not forget to enable ItkVtkGlue module. You will have to provide the path to the VTK directory in your system.
 
 #Compile ttt
 
@@ -19,6 +19,8 @@ Clone out github repository
 ttt employs CMake build system to generate the different software products of the framework. To configure the sources, create a build directory and execute
 
 ` cmake <path-to-ttt-directory`
+
+Introduce ITK, QT and boost paths if cmake does not find them.
 
 Once you have configured the system, you can build invoking
 
