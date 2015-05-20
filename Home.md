@@ -9,4 +9,5 @@ Cilla R, Mechery V, Hernandez de Madrid B, Del Signore S, Dotu I, Hatini V (2015
 
 Currently, TTT provides algorithms for [Deconvolution](./Deconvolution). We are working hard to release algorithms for [Hessian object detection](./Hessian-filters), [Anisotropic Diffusion](./Anisotropic-diffusion), [AJ Graphs](./AJ-Graphs), [Cell Graphs](./Cell-Graphs) and [Cell Lineage Extraction](./Cell-Lineage-extraction). In the future a Qt GUI will be provided.
 
+Although otherwise noticed, the ttt components are released under a GNU GPL v3 Licence
 Probably you want to take a look into the [Install].

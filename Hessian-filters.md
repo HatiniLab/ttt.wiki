@@ -16,3 +16,20 @@ Diffusion based feature enhancement
 Anisotropic diffusion
 Plate/Tube enhancing diffusion
 PlateEnhancementDiffusionTest
+
+
+TestObjectFilters
+
+  FrameType inputImage;
+  HessianType ouputImage;
+
+  typedef itk::ImageToHessianImageFilter<FrameType,HessianType> HessianCalculator;
+
+  typedef ttt::HessianToHessianMeasurementImageFilter<PlatenessFunctorType> PlatenessFunctor;
+
+  typedef ttt::HessianToHessianMeasurementImageFilter<VertexnessFunctorType> PlatenessFunctor;
+
+  HessianCalculator --> PlatenessFunctor
+
+                        VertexnessFunctor
+EndTest;
