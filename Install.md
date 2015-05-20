@@ -29,3 +29,7 @@ Once you have configured the system, you can build it invoking
 You can execute the different tests described on this guide employing
 
 ` make test <TestName>`
+
+# What now?
+
+You can learn the basics about the ttt framework
