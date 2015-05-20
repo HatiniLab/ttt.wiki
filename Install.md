@@ -4,7 +4,7 @@ ttt is mostly written in C++ employing [Insight Toolkit](http://www.itk.org/) to
 Linux/Ubuntu
 *  First, install boost, Qt5 and COIN-OR CLP from the software repository
 
-          `apt-get install  libboost-graph-dev qtbase5-dev coinor-libclp-dev`
+   `apt-get install  libboost-graph-dev qtbase5-dev coinor-libclp-dev`
 
 * Build [VTK](http://www.vtk.org/Wiki/VTK/Configure_and_Build) with Qt5 support.
 
@@ -12,20 +12,20 @@ Linux/Ubuntu
 
 #Compile ttt
 
-Clone out github repository
+Clone our github repository
 
 `git clone http://www.github.com/hatinilab/ttt`
 
 ttt employs CMake build system to generate the different software products of the framework. To configure the sources, create a build directory and execute
 
-` cmake <path-to-ttt-directory`
+` cmake <path-to-ttt-directory>`
 
 Introduce ITK, QT and boost paths if cmake does not find them.
 
-Once you have configured the system, you can build invoking
+Once you have configured the system, you can build it invoking
 
-`make`
+` make`
 
 You can execute the different tests described on this guide employing
 
-`make test <TestName>`
+` make test <TestName>`
