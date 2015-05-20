@@ -1,7 +1,7 @@
 
 ttt is mostly written in C++ employing [Insight Toolkit](http://www.itk.org/) to perform image processing, [VTK](http://www.vtk.org/) for visualization, [Qt](https://www.qt.io/) at the graphical interface, [boost](http://www.boost.org/) to model [graphs](http://www.boost.org/libs/graph/doc/) and [COIN-OR](http://www.coin-or.org/) to solve [integer programming](http://www.coin-or.org/projects/Clp.xml) optimization problems. You need to have this software properly configured in your system to use the complete functionality of our system.
 #Install Prerequisites
- ##  Linux/Ubuntu
+Linux/Ubuntu
 *  First, install boost and qt and COIN-OR CLP from the software repository
 
 * `apt-get install  libboost-graph-dev qtbase5-dev coinor-libclp-dev`
